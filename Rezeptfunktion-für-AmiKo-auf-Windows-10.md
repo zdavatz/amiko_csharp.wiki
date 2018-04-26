@@ -1,1 +1,1 @@
-Welcome to the amiko_csharp wiki!
+1. Bestehende Adresse importieren via dem Windows 10 [Peoples App](https://www.microsoft.com/en-us/store/p/microsoft-people/9nblggh10pg8?activetab=pivot%3aoverviewtab#)
