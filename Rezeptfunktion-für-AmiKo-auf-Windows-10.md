@@ -9,3 +9,4 @@
 9. AMK Files werden pro Patient historisiert, neuestes File ist immer zuoberst rechts, ![siehe](http://dev.ywesee.com/uploads/att/Rezeptarchiv.png) Siehe macOS.
 10. AMK Files müssen per Drag and Drop importiert oder exportiert werden können. Siehe macOS.
 11. Doppelklicken auf ein .amk File öffnet das AMK File im AmiKo/CoMed auf Windows.
+12. _Interaktionen überprüfen_ nimmt den User zu der ausgefüllten Interaktions-Anicht. Siehe macOS.
