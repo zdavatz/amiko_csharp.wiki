@@ -6,4 +6,4 @@
 6. Rezept mit Arztadresse, Patientenaddresse, Packungen und Bemerkungen in einem .amk File speichern. Siehe macOS.
 7. Beim bestehenden Rezept muss man die Patientenadresse austauschen können. Wenn man Speichern klickt, kann man das Rezept entweder überschreiben oder als neues Rezept speichern. Beides generiert einen neuen Hash. Siehe macOS.
 8. Rezept muss als .amk Attachment im Mail-Programm geöffnet werden können. Betreff und Body müssen wie folgt ausgefüllt ![werden.](http://dev.ywesee.com/uploads/att/Mail_Subject_Body.png) Siehe macOS.
-9. AMK Files werden pro Patient historisiert, neuestes File ist immer zuoberst rechts, ![siehe](http://dev.ywesee.com/uploads/att/Rezeptarchiv.png). Siehe macOS.
+9. AMK Files werden pro Patient historisiert, neuestes File ist immer zuoberst rechts, ![siehe](http://dev.ywesee.com/uploads/att/Rezeptarchiv.png) Siehe macOS.
