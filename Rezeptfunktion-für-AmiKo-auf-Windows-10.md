@@ -1,1 +1,8 @@
-1. Bestehende Adresse importieren via dem Windows 10 [Peoples App](https://www.microsoft.com/en-us/store/p/microsoft-people/9nblggh10pg8?activetab=pivot%3aoverviewtab#)
+1. Bestehende Adressen vom Windows 10 User importieren via dem [Peoples App](https://www.microsoft.com/en-us/store/p/microsoft-people/9nblggh10pg8?activetab=pivot%3aoverviewtab#)
+2. Adresse im AmiKo-Adressbuch speichern in einer Sqlite DB. Siehe iOS und macOS von AmiKo. Beide speichern die Patientenadresse in einer SQlite DB.
+3. Arztadresse verwalten mit Unterschrift Möglichkeit von Gif oder Unterschrift via der Maus (siehe macOS).
+4. Patienten eine oder mehrere Packungen zuweisen.
+5. Jeder Packung eine Bemerkung hinzufügen können.
+6. Rezept mit Arztadresse, Patientenaddresse, Packungen und Bemerkungen in einem .amk File speichern. Siehe macOS.
+7. Beim bestehenden Rezept muss man die Patientenadresse austauschen können. Wenn man Speichern klickt, kann man das Rezept entweder überschreiben oder als neues Rezept speichern. Beides generiert einen neuen Hash. Siehe macOS.
+8. Rezept muss als .amk Attachment im Mail-Programm geöffnet werden können. Betreff und Body müssen wie folgt ausgefüllt werden: 
