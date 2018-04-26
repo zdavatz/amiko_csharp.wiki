@@ -13,4 +13,4 @@
 1. Doppelklicken auf ein .amk File öffnet das AMK File im AmiKo/CoMed auf Windows.
 1. _Interaktionen überprüfen_ nimmt den User zu der ausgefüllten Interaktions-Anicht. Siehe macOS.
 1. AmiKo/CoMed.Appx Datei erstellen mit VisualStudio Community Edition.
-1. AmiKo/CoMed muss mit .net .4.7.1 funktionieren auf Windows 10. Siehe Issues [#1](https://github.com/zdavatz/amiko_csharp/issues/1) [https://github.com/zdavatz/amiko_csharp/issues/2](#2) [#3](https://github.com/zdavatz/amiko_csharp/issues/4) und [#4](https://github.com/zdavatz/amiko_csharp/issues/4).
+1. AmiKo/CoMed muss mit .net .4.7.1 funktionieren auf Windows 10. Siehe Issues [#1](https://github.com/zdavatz/amiko_csharp/issues/1) [#2](https://github.com/zdavatz/amiko_csharp/issues/2) [#3](https://github.com/zdavatz/amiko_csharp/issues/4) und [#4](https://github.com/zdavatz/amiko_csharp/issues/4).
