@@ -1,5 +1,7 @@
 1. Bestehende Adressen vom Windows 10 User importieren via dem [Peoples App](https://www.microsoft.com/en-us/store/p/microsoft-people/9nblggh10pg8?activetab=pivot%3aoverviewtab#).
-1. Adresse im AmiKo-Adressbuch speichern in einer Sqlite DB. Siehe iOS und macOS von AmiKo. Beide speichern die Patientenadresse in einer SQlite DB.
+1. Übernommene Adresse im AmiKo-Adressbuch speichern in einer Sqlite DB. Siehe macOS von AmiKo.
+1. Gespeicherte Adresse im AmiKo Adressbuch muss editierbar sein. 
+1. Jede Adresse im AmiKo Adressbuch hat einen Hash. Siehe macOS. So können bei Importieren von Rezepten doppelte Rezeptbuch-Einträge verhindert werden können.
 1. Arztadresse verwalten mit Unterschrift Möglichkeit von Gif oder Unterschrift via der Maus (siehe macOS).
 1. Patienten eine oder mehrere Packungen zuweisen.
 1. Jeder Packung eine Bemerkung hinzufügen können.
