@@ -4,7 +4,7 @@
 1. Jede Adresse im AmiKo Adressbuch hat einen Hash. Siehe macOS. So können bei Importieren von Rezepten doppelte Rezeptbuch-Einträge verhindert werden.
 1. Arztadresse verwalten mit Unterschrift Möglichkeit von Gif oder Unterschrift via der Maus (siehe macOS).
 1. Patienten eine oder mehrere Packungen zuweisen.
-1. Packung wird via _Klick auf Packung_ hinzugefügt. Siehe macOS. ![Packung hinzufügen.](http://dev.ywesee.com/uploads/att/Packung_hinzufuegen.png)
+1. Packung wird via _Klick auf Packung_ hinzugefügt. Siehe macOS. ![Packung hinzufügen.](http://dev.ywesee.com/uploads/att/Packung_hinzufuegen.png) Packungen auf Windows 10 können schon einzeln angeklickt werden.
 1. Jeder Packung eine Bemerkung hinzufügen können.
 1. Rezept mit Arztadresse, Patientenaddresse, Packungen und Bemerkungen in einem .amk File speichern. Siehe macOS.
 1. Beim bestehenden Rezept muss man die Patientenadresse austauschen können. Wenn man Speichern klickt, kann man das Rezept entweder überschreiben oder als neues Rezept speichern. Beides generiert einen neuen Hash. Siehe macOS.
