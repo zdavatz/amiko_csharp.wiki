@@ -14,3 +14,4 @@
 1. _Interaktionen überprüfen_ nimmt den User zu der ausgefüllten Interaktions-Anicht. Siehe macOS.
 1. AmiKo/CoMed.Appx Datei erstellen mit VisualStudio Community Edition. Die .appx Datei wird dann in den Windows-Store hochgeladen.
 1. AmiKo/CoMed muss mit .net 4.7.1 funktionieren auf Windows 10. Siehe Issues [#1](https://github.com/zdavatz/amiko_csharp/issues/1) [#2](https://github.com/zdavatz/amiko_csharp/issues/2) [#3](https://github.com/zdavatz/amiko_csharp/issues/4) und [#4](https://github.com/zdavatz/amiko_csharp/issues/4).
+1. Print-Ansicht Beispiele von macOS. ![Print-Ansicht.](https://github.com/zdavatz/amiko-osx/files/1956386/Rezept.pdf)
